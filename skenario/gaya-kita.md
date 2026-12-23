@@ -16,3 +16,4 @@ Teknik upload boleh banyak, gaya tetap gaya kita. Tidak ikut gaya orang lain.
 - Deskripsi: like dan subscribe, biar tidak hilang dari berandamu
 - Shorts vertikal dan Long landscape, script skenario SEO dimatangkan dulu sebelum generate
 - Gaya kamera kreatif POV: POV tokoh, over shoulder, low angle pede, high angle ditinggal, close-up detail tangan uang dan mata, match cut antar scene
+- Video logis, kamera tidak tembus tembok/orang/benda, badan tidak tembus, semua masuk normal

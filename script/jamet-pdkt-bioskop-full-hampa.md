@@ -52,3 +52,13 @@ Lagu: Hampa_Ari_Lasso_Cover.mp3
 - Kamera ikut jalan handheld pelan di samping jamet, bukan drone, tidak melayang
 - Match cut: uang di tangan pasar -> uang di tangan depan rumah cewek -> uang di teras malam
 - Shot rhythm 2-3 detik, kadang 5 detik buat zoom muka nyanyi
+
+## Logika video dan kamera
+- Video harus logis, sebab akibat jelas, tidak ada yang ujug-ujug muncul atau hilang
+- Kamera tidak boleh tembus tembok, orang, dagangan, motor, pohon, atau benda apa pun
+- Kamera bergerak di ruang nyata: diam, slow push-in, slow pan, handheld ikut jalan di samping tokoh
+- POV tetap logis: kamera di posisi mata tokoh, tidak melayang, tidak zoom aneh
+- Orang jalan solid kaki di tanah, sepeda motor masuk dari jalan normal, berhenti normal
+- Badan orang tidak tembus badan orang lain, terutama di pasar ramai
+- Barang sudah ada dari frame pertama atau dibawa masuk normal
+- Arah jalan konsisten antar scene, lokasi Bogor sama layout-nya
