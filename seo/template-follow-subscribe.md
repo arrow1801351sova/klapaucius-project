@@ -1,15 +1,22 @@
 # Template Like & Subscribe
 
+Kalimat kunci: Like dan subscribe agar tidak kehilangan channel ini.
+
+## Di video
+Teks muncul di 3 detik terakhir, di bawah, tidak menutup muka:
+LIKE & SUBSCRIBE
+AGAR TIDAK KEHILANGAN CHANNEL INI
+
 ## Shorts
 Deskripsi akhir:
-Like dan subscribe buat cover lagu sedih berikutnya.
+Like dan subscribe agar tidak kehilangan channel ini.
 
 Komentar pin:
-Yang pernah ngerasa kayak lagu ini, like dan subscribe ya. Cover berikutnya lagi disiapkan.
+Yang pernah ngerasa kayak lagu ini, like dan subscribe agar tidak kehilangan channel ini. Cover berikutnya lagi disiapkan.
 
 ## Long YouTube
 Deskripsi akhir:
-Terima kasih sudah menonton sampai habis. Like dan subscribe biar tidak ketinggalan cover lagu berikutnya, nyalakan loncengnya juga ya.
+Terima kasih sudah menonton sampai habis. Like dan subscribe agar tidak kehilangan channel ini, nyalakan loncengnya juga ya.
 
 Komentar pin:
-Terima kasih sudah mampir. Like dan subscribe buat cover berikutnya, request lagu tulis di komentar.
+Terima kasih sudah mampir. Like dan subscribe agar tidak kehilangan channel ini, request lagu tulis di komentar.
