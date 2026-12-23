@@ -4,8 +4,7 @@ Kalimat kunci: Subscribe, biar tidak hilang dari berandamu.
 
 ## Di video
 Teks muncul di 3 detik terakhir, di bawah, tidak menutup muka:
-SUBSCRIBE
-BIAR TIDAK HILANG DARI BERANDAMU
+LIKE & SUBSCRIBE (pendek, di atas, 3 detik terakhir)
 
 ## Shorts
 Deskripsi akhir:
