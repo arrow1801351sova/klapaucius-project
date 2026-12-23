@@ -62,3 +62,14 @@ Lagu: Hampa_Ari_Lasso_Cover.mp3
 - Badan orang tidak tembus badan orang lain, terutama di pasar ramai
 - Barang sudah ada dari frame pertama atau dibawa masuk normal
 - Arah jalan konsisten antar scene, lokasi Bogor sama layout-nya
+
+## Referensi adegan film buat ditiru
+Tiap scene tiru gerak kamera dan blocking adegan film yang dikenal, gaya tetap gaya kita Bogor vintage, tokoh tetap jamet dan cewek hijab sempurna.
+
+- Scene 1-3 teras ngelamun: tiru pembuka film sedih Indonesia jadul, wide sawah rumah kampung, kamera mendekat pelan, zoom muka ngelamun nyanyi
+- Scene 4-6 PDKT jembatan: tiru adegan ketemu pertama film remaja, POV jamet lihat cewek senyum, over shoulder grogi, close-up kantong kosong lucu
+- Scene 7-14 pasar jualan: tiru adegan pasar film komedi jadul, kamera rendah di lapak, tangan pembeli, jamet teriak nawarin dagangan
+- Scene 15-18 berkelahi pasar: tiru adegan salah tuduh film komedi aksi jadul, orang nuding, jamet geleng bukan pelakunya, dorong-dorongan, dagangan berantakan, jamet jatuh babak belur ringan, jangan sadis, badan tidak tembus, kamera handheld di samping keributan tidak tembus orang
+- Scene 19-22 jemput cewek: tiru adegan pede mau kencan, low angle jamet rapikan rambut emo, jalan semangat, over shoulder lihat rumah cewek
+- Scene 23-25 ditinggal motor: tiru adegan patah hati klasik, motor cowo lain datang normal dari jalan, cewek naik, motor pergi, high angle jamet kecil sendiri pegang uang, zoom muka berkaca hujan
+- Scene 26-28 outro: tiru penutup film sedih, jamet jalan pulang jembatan Bogor, malam teras sendiri, kamera pull-back pelan fade out
