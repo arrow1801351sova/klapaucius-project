@@ -1,4 +1,4 @@
-# SEO: Jamet PDKT Bioskop
+# SEO Long YouTube: Jamet PDKT Bioskop
 
 ## Shorts
 Title: Jamet Bela-Belain Jualan Buat Bioskop, Eh Ceweknya Dijemput Cowo Lain

@@ -1,6 +1,6 @@
 # Script: Jamet PDKT Bioskop
 
-Format: Shorts vertikal 9:16 dan Long landscape 16:9. Gaya kita: sinematik vintage 1980-an, lokasi asli Bogor, clean tanpa teks, tokoh sama persis.
+Format: Long YouTube landscape 16:9 saja. Bukan Shorts. Gaya kita: sinematik vintage 1980-an, lokasi asli Bogor, clean tanpa teks, tokoh sama persis.
 
 Karakter utama: jamet, rambut emo nutup satu mata, kumis tipis, kurus kulit cokelat gelap, kemeja longgar terkancing penuh, celana panjang longgar sampai mata kaki.
 Cewek: hijab menutup dada sempurna, lengan panjang longgar, rok panjang longgar sampai mata kaki.
