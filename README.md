@@ -16,3 +16,14 @@ Biar tidak bakar limit video, tidak generate ulang-ulang.
 - Perempuan menutup aurat sempurna, pria pakaian sopan longgar celana panjang
 - Deskripsi tanpa kata AI
 - Thumbnail dari tokoh asli di video, bikin penasaran buat klik
+
+## Format YouTube
+- Shorts (vertikal 9:16) dan Long (landscape 16:9), dua-duanya disiapkan script, skenario, SEO-nya
+- Setiap video ada ajakan follow dan subscribe
+
+## Template ajakan follow & subscribe
+Shorts, di akhir deskripsi dan komentar pin:
+"Follow dan subscribe buat cover lagu sedih berikutnya."
+
+Long, di akhir deskripsi dan komentar pin:
+"Terima kasih sudah menonton. Follow dan subscribe biar tidak ketinggalan cover lagu berikutnya, nyalakan loncengnya juga ya."
