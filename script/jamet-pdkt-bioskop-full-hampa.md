@@ -40,3 +40,15 @@ Lagu: Hampa_Ari_Lasso_Cover.mp3
 - Cewek hijab menutup dada, lengan panjang longgar, rok panjang sampai mata kaki
 - Jamet kemeja longgar terkancing, celana panjang longgar
 - Clean tanpa teks, papan nama tidak terbaca
+
+## Gaya kamera kreatif POV
+- POV jamet: kamera jadi mata jamet lihat cewek, lihat kantong kosong, lihat uang di tangan, lihat motor cowo lain pergi
+- POV cewek sebentar: lihat jamet grogi dari depan, biar penonton ngerasain PDKT-nya
+- POV dagangan di pasar: kamera rendah di lapak, tangan pembeli datang, dagangan berantakan pas keributan
+- POV dari jembatan Bogor: kamera diam, jamet jalan masuk frame, lalu zoom muka sedih
+- Over shoulder: dari belakang bahu jamet lihat rumah cewek, cewek keluar, motor datang
+- Low angle lucu: jamet kelihatan pede pas mau jemput, lalu high angle pas ditinggal, jamet kelihatan kecil sendiri
+- Close-up detail: tangan hitung uang, rambut emo ditiup angin, mata berkaca, sepatu jalan di tanah basah
+- Kamera ikut jalan handheld pelan di samping jamet, bukan drone, tidak melayang
+- Match cut: uang di tangan pasar -> uang di tangan depan rumah cewek -> uang di teras malam
+- Shot rhythm 2-3 detik, kadang 5 detik buat zoom muka nyanyi
