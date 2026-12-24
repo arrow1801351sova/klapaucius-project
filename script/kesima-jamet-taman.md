@@ -18,3 +18,8 @@ Cewek hijab sempurna muncul sebagai bayangan/kenangan, senyum tatapan, tidak pel
 8. Outro jamet nyanyi takkan bisa tergantikan, kamera pull-back pelan stabil, fade out, LIKE & SUBSCRIBE pendek di atas 3 detik terakhir.
 
 Aturan: clean tanpa teks, logis, kamera tidak tembus, tidak ada yang ujug-ujug muncul, semua masuk normal dari jalan taman.
+
+## Koreksi Icas 2026-12-24
+- Tidak ada koper, tidak ada tas, di semua scene
+- Tidak ada cewek, kelompok jamet saja
+- Orangnya jangan berubah-ubah, tiga orang yang sama persis antar scene: jamet utama nyanyi, teman piano, teman gitar akustik
