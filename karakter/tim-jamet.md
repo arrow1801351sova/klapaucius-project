@@ -15,3 +15,4 @@ Aturan tim:
 - Instrumen piano dan gitar akustik saja
 - Background taman, kamera agak jauhan wide stabil, nyanyi stabil
 - Clean tanpa teks, logis, kamera tidak tembus
+- Jamet bergumam saja, mulut bergerak kecil tidak jelas, tidak lip sync penuh, biar tidak kelihatan meleset dari lagu
