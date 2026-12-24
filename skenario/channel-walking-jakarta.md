@@ -18,3 +18,6 @@ Malam: Jalan Sudirman lampu kota, Kota Tua malam, Jalan Sabang kuliner, Glodok P
 - Lokasi asli Jakarta yang jelas, background jangan kelihatan AI
 - Orang lalu lalang normal jauh, badan tidak tembus
 - Tidak fokus ke perempuan buka aurat, ambil pemandangan kota
+
+## Tempat bersejarah Jakarta
+Kota Tua Fatahillah, Monas, Glodok Pecinan, Pelabuhan Sunda Kelapa kapal Pinisi, Museum Nasional, Istiqlal dan Katedral, Gedung Arsip Nasional, Taman Prasasti, Menteng rumah kolonial, Pasar Baru
