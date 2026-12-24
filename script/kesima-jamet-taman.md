@@ -31,3 +31,5 @@ Aturan: clean tanpa teks, logis, kamera tidak tembus, tidak ada yang ujug-ujug m
 - Ada zoom jari piano teman NTT main piano
 - Ada zoom jari gitar teman Jawa kuli petik gitar akustik
 - Potong 2-3 detik antar detail, balik ke medium wide tim bertiga stabil
+- Tidak statis begitu saja: kamera bergerak pelan, potong medium wide tim, zoom sepatu, zoom jari piano, zoom jari gitar, balik medium wide, lip sync bergumam ikut lagu
+- Referensi terkunci: karakter/tim-jamet-medium-wide.jpg, karakter/zoom-sepatu.jpg, karakter/zoom-jari-piano.jpg, karakter/zoom-jari-gitar.jpg
