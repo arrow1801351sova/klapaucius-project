@@ -34,3 +34,4 @@ Aturan: clean tanpa teks, logis, kamera tidak tembus, tidak ada yang ujug-ujug m
 - Tidak statis begitu saja: kamera bergerak pelan, potong medium wide tim, zoom sepatu, zoom jari piano, zoom jari gitar, balik medium wide, lip sync bergumam ikut lagu
 - Referensi terkunci: karakter/tim-jamet-medium-wide.jpg, karakter/zoom-sepatu.jpg, karakter/zoom-jari-piano.jpg, karakter/zoom-jari-gitar.jpg
 - Alternatif Icas: video still saja, lihatin mereka nyanyi tapi gerak-gerak, jamet lip sync sambil joget kecil, NTT piano gerak, Jawa kuli gitar gerak, medium wide taman stabil bergerak pelan, konsisten orangnya
+- Mode CCTV taman terkunci: karakter/tim-jamet-cctv-taman.jpg, itu jangan berubah-ubah
