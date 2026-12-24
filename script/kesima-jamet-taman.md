@@ -24,3 +24,10 @@ Aturan: clean tanpa teks, logis, kamera tidak tembus, tidak ada yang ujug-ujug m
 - Tidak ada cewek, kelompok jamet saja
 - Orangnya jangan berubah-ubah, tiga orang yang sama persis antar scene: jamet utama nyanyi, teman piano, teman gitar akustik
 - Formasi bertiga: 1 jamet utama nyanyi di tengah, 1 orang NTT main piano, 1 orang Jawa main gitar akustik, semua tidak ganteng, pakaian rapi kayak jamet, orangnya sama persis antar scene
+
+## Detail kamera Icas
+- Nanti lip sync dengan lagu, jamet bergumam kecil mengikuti lagu
+- Ada zoom sepatu jamet di rumput taman, sepatu tertutup rapi ketuk pelan ikut tempo
+- Ada zoom jari piano teman NTT main piano
+- Ada zoom jari gitar teman Jawa kuli petik gitar akustik
+- Potong 2-3 detik antar detail, balik ke medium wide tim bertiga stabil
