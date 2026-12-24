@@ -23,3 +23,4 @@ Aturan: clean tanpa teks, logis, kamera tidak tembus, tidak ada yang ujug-ujug m
 - Tidak ada koper, tidak ada tas, di semua scene
 - Tidak ada cewek, kelompok jamet saja
 - Orangnya jangan berubah-ubah, tiga orang yang sama persis antar scene: jamet utama nyanyi, teman piano, teman gitar akustik
+- Formasi bertiga: 1 jamet utama nyanyi di tengah, 1 orang NTT main piano, 1 orang Jawa main gitar akustik, semua tidak ganteng, pakaian rapi kayak jamet, orangnya sama persis antar scene
