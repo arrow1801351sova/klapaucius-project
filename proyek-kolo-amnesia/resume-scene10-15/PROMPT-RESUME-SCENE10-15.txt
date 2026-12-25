@@ -1,0 +1,116 @@
+PAKET RESUME "APA KAU AMNESIA" LONG — SCENE 10 (PERBAIKAN) SAMPAI 15
+Dibuat 25 Des 2026, setelah Icas2 kena limit video 7 hari di scene 10.
+Paket ini siap dikasih ke akun/generator mana pun tanpa briefing ulang.
+
+STATUS TERAKHIR
+- Beat 1-9 FINAL, sudah digabung 90 detik (scene 7 ayam fixed, scene 8 tangga
+  jarak lebar tidak nabrak, scene 9 sofa tepat 2 orang).
+- Scene 10 tukang galon: ADA tapi KANDIDAT BERCACAT, harus generate ulang.
+  Cacatnya: (1) celana tukang galon kependekan di atas mata kaki,
+  (2) masuknya dari balik pojok sudah agak besar, bukan kecil dari jauh,
+  (3) kaki jamet selonjor menekuk sendiri di akhir klip.
+- Scene 11-15: BELUM digenerate sama sekali.
+- BERHENTI di scene 15. Scene 16 (bencong) JANGAN dulu, tunggu arahan Icas.
+- Total proyek: 22 scene x 10 detik, lagu full sekitar 227 detik.
+
+ISI PAKET
+- referensi-gang-jamet.jpg  = referensi wajah/baju jamet + gang (pakai ini)
+- jamet-sheet.webp          = sheet karakter jamet
+- audio/amnesia-scene10..15 = potongan lagu tiap scene, tempel ke MP4-nya
+
+ATURAN SEMUA SCENE (tidak boleh dilanggar)
+Long horizontal 16:9, 1280x720, tepat 10 detik per scene. Hard cut tiap
+scene, posisi jamet berubah drastis. Wajah/baju/gang/framing/warna sama
+persis referensi. Jamet mulut tertutup, tidak nyanyi, cuek. Semua yang
+masuk solid opak terus-menerus dari jauh kelihatan kecil dulu; tidak
+warp/fade/teleport/berubah bentuk/ukuran tidak wajar. Tidak ada orang
+dobel/ketiga. Tidak ada nabrak, hampir nabrak, atau kekerasan. Semua
+laki-laki celana panjang sampai mata kaki. Clean: tanpa teks, caption,
+subtitle, sign, poster, watermark, logo. Raw HP handheld natural,
+jangan kelihatan AI/glossy.
+
+PROMPT DASAR (tempel di depan prompt tiap scene)
+Photorealistic raw amateur phone video, horizontal 16:9, hard cut to a new
+moment in the exact same narrow concrete kampung alley as the reference
+image, same camera framing and color, natural daylight, faded natural
+color, slight grain, deep focus, gentle handheld micro-shake, no zoom.
+Plain off-white wall on the left ending at a corner, concrete ground, same
+background houses, gate, plants and parked motorcycle, nothing suddenly
+appears, background empty except what the scene describes. The exact same
+thin Indonesian man, identical face, emo black hair covering one eye, thin
+mustache, cream long-sleeve button shirt, black belt, dark brown loose
+long trousers to the ankles, worn black shoes, mouth closed, not singing,
+sad and indifferent, in the new position described for this scene.
+Everything that enters comes continuously from the far background, small in
+the distance first, fully solid and opaque in every frame, normal realistic
+size, continuous motion, never transparent, never fading, never
+teleporting, never changing shape, wide safe gap, nothing hits or nearly
+hits anyone, no violence, peaceful. No extra or duplicate people anywhere.
+Clean image: no text, no caption, no subtitle, no sign, no poster, no
+watermark, no logo. Must not look glossy or AI-generated.
+
+SCENE 10 — PERBAIKAN, timing 90-100 detik, audio scene10
+Hard cut: the man sits on the concrete ground leaning against the left
+wall close to the camera, legs stretched out straight and staying still
+for the whole clip, mouth closed, indifferent. Exactly one male water-
+gallon delivery man in loose modest clothes with long trousers reaching
+his ankles pushes a plain blue gallon cart with no writing, entering
+continuously from the far background small in the distance first, coming
+down the right side of the alley with a wide safe gap. The plain blue
+gallons wobble slightly but none falls. He exits past the front of the
+frame. Total people: only the sitting man and the one delivery man.
+
+SCENE 11 — timing 100-110 detik, audio scene11
+Hard cut: the man stands at the far corner at the end of the wall, hands
+in pockets, mouth closed. One normal-sized goat enters continuously from
+the far background, stops in the middle of the alley and stares at the man
+for a few seconds, the man stares back indifferently, then the goat walks
+calmly out past the front of the frame. Only the man and one goat, nobody
+else.
+
+SCENE 12 — timing 110-120 detik, audio scene12
+Hard cut: the man squats at the front right close to the camera, mouth
+closed, indifferent. One elementary-school boy in a plain white long-
+sleeve shirt with no badge or logo and long red trousers to the ankles runs
+in continuously from the far background holding a kite string and looking
+up; one plain kite with no writing flies above the alley connected to the
+string. The boy passes with a wide safe gap, never touching the man, and
+exits past the front of the frame. Only the man and one boy.
+
+SCENE 13 — timing 120-130 detik, audio scene13
+Hard cut: the man stands alone far away at the alley corner, small in the
+frame, mouth closed, sad and indifferent. Quiet moment: one plain plastic
+bag drifts slowly on the wind along the alley from the far background to
+the front, continuous motion, passing far from the man, exiting the frame.
+Nobody else at all.
+
+SCENE 14 — timing 130-140 detik, audio scene14
+Hard cut to a closer medium shot: the man leans against the left wall, face
+larger in frame, mouth closed, sad and indifferent, not singing, not
+turning his head. Far in the background, exactly two men in long trousers
+walk across the alley, small and blurred, never coming closer. Nobody
+else, no duplicates.
+
+SCENE 15 — timing 140-150 detik, audio scene15 (BUKAN kucing, versi benar)
+Hard cut: the man sits on the concrete ground leaning against the left
+wall in the middle-left of frame, knees bent, mouth closed, indifferent,
+not buying anything. The same plain bakso cart with no writing from
+scene 6 returns, pushed by the same bakso vendor now wearing long trousers
+to the ankles, entering continuously from the far background small first,
+coming down toward the front. Exactly one man in long trousers walks
+beside the cart. Wide safe gap from the sitting man, nothing hits or
+nearly hits anyone. Cart, vendor and the one man exit past the front of
+the frame, background empty after they leave. Total people: only the
+sitting man, the vendor, and one man. Clean, no text or logo on the cart.
+STOP here, do not continue to scene 16.
+
+CEK SEBELUM KIRIM BALIK (tiap scene)
+1. Wajah/baju jamet dan gang sama persis referensi?
+2. Posisi jamet beda drastis dari scene sebelumnya, mulut tertutup?
+3. Yang masuk kelihatan kecil dari jauh dulu, solid, ukuran normal?
+4. Jumlah orang pas, tidak ada dobel/orang ketiga di ujung gang?
+5. Celana semua sampai mata kaki, tidak ada nabrak/hampir nabrak?
+6. Clean tanpa teks/logo, audio timing-nya benar?
+Kalau satu saja gagal, generate ulang scene itu, jangan lanjut scene
+berikutnya. Kalau kena limit di tengah, berhenti dan lapor jujur sampai
+scene berapa yang jadi, jangan lompat scene.
