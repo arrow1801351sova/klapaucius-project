@@ -22,3 +22,8 @@ Jamet ngelamun tenggelam sedada karena banjir di gang kecil. Muka bengong datar,
 - Lagu: reff Someone You Loved cover Aan Hanani, sekitar 25 detik reff dalam total sekitar 31 detik.
 - Judul: Someone You Loved - Lewis Capaldi | Now The Day Bleeds Cover Aan Hanani #shorts
 - Caption: apa ini atau gimana. Deskripsi keyword, tanpa kata AI.
+
+## Update Boss 2026-12-31 23:14
+Gambar master disetujui Boss: `script/jamet-banjir-master.webp`. Wajah sudah benar.
+Awalnya ada gelembung di permukaan air, lalu jamet muncul ke permukaan sampai sedada, bengong liatin yang hanyut lewat, lalu dia masuk air lagi ketarik ke bawah, muncul gelembung, loop ke gelembung awal.
+Kamera ngapung sejajar permukaan air setinggi dada, diam satu titik goyang pelan, tidak zoom, framing awal dan akhir sama persis.
