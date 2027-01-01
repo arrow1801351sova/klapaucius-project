@@ -37,3 +37,7 @@ Timing:
 - 12,5-15,0: ketarik ke bawah sampai hilang.
 - 15,0-16,9: gelembung persis posisi/framing/level air kayak detik 0, loop mulus ke awal.
 Kunci loop: framing, level air, posisi gelembung, fase goyang kamera awal=akhir; tidak ada barang hanyut tersisa di frame akhir.
+
+## Update Boss 2027-01-01 09:36: kejar ayam keluar kamera
+Awal jamet muncul dari dalam air sampai sedada, bengong. Ayam di baskom lewat, dia liat ayam itu, lalu ngejar ayam keluar kamera sampai frame kosong. Loop: dia muncul lagi dari bawah/air kayak awal. Tidak ada nyelem tiba-tiba pas ayam lewat.
+Timing 16,9 detik: 0-1,5 gelembung/kosong, 1,5-4 muncul sedada, 4-10 bengong ember/sandal lewat, 10-12 ayam baskom lewat dia nengok, 12-15,5 ngejar ayam keluar kamera, 15,5-16,9 frame kosong/gelembung sama kayak awal.
